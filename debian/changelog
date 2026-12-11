@@ -1,8 +1,32 @@
-openslide (3.4.1+dfsg-deepin1) unstable; urgency=medium
+openslide (3.4.1+dfsg-7+deb13u1) trixie; urgency=medium
 
-  * Rebuild
+  * CVE-2026-48977.patch: new: fix CVE-2026-48977.
+    The change lacks attempt to apply the test case, because the binary
+    representation of a newly introduced test file is not possible in the
+    patch. (Closes: #1140003)
 
- -- Deepin Packages Builder <packages@deepin.org>  Fri, 11 Nov 2022 18:01:58 +0800
+ -- Étienne Mollier <emollier@debian.org>  Sun, 14 Jun 2026 19:17:44 +0200
+
+openslide (3.4.1+dfsg-7) unstable; urgency=medium
+
+  * Non-maintainer upload.
+
+  [ Mathieu Malaterre ]
+  * d/control: Replace Build-Depends: libgtk2.0-dev with subset glib,
+    gdk-pixbuf, and cairo. Closes: #967673
+
+ -- Bastian Germann <bage@debian.org>  Thu, 24 Aug 2023 23:17:26 +0000
+
+openslide (3.4.1+dfsg-6) unstable; urgency=medium
+
+  * Team upload.
+  * Use multi orig tarball for test data
+  * Add autopkgtests
+  * Add copyright for test data
+  * Add salsa-ci file
+  * Bump Standards-Version to 4.6.1 (no changes needed)
+
+ -- Mohammed Bilal <mdbilal@disroot.org>  Tue, 24 May 2022 02:43:35 +0530
 
 openslide (3.4.1+dfsg-5) unstable; urgency=medium
 
